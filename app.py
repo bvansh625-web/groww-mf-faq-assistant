@@ -134,11 +134,6 @@ if question:
                 matched_scheme = scheme
                 break
 
-        )
-
-)
-        )
-
         topic = find_topic(q)
 
         if not matched_scheme:
