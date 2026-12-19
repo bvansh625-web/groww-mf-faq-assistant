@@ -16,18 +16,27 @@ This document stores verified scheme information for the Groww Mutual Fund FAQ A
 - Official factsheet:
 - Last verified date:
 
+
 ## 2. Bandhan Flexi Cap Fund
 
-- Official scheme page:
-- Scheme category:
-- Investment objective:
-- Benchmark:
-- Riskometer:
-- Minimum investment:
-- Minimum SIP:
-- Exit load:
-- Official factsheet:
-- Last verified date:
+- Official source: Bandhan Mutual Fund Factsheet
+- Factsheet date: October 2026
+- Pages: 28–30
+- Scheme category: Flexi Cap Fund
+- Inception date: 28 September 2005
+- Investment objective: Long-term wealth creation through investments across large, mid and small-cap equity and equity-related instruments.
+- Benchmark: BSE 500 TRI
+- Riskometer: Very High
+- Minimum lump sum: ₹1,000
+- Minimum SIP: ₹100 (minimum 6 instalments)
+- Exit load: Within 365 days, 1% on the portion exceeding 10% of investment; nil on the first 10%. Nil after 365 days.
+- Regular Plan BER: 1.54%
+- Direct Plan BER: 0.96%
+- Fund managers: Mr. Manish Gunwani and Mr. Viraj Kulkarni
+- NAV date: 30 October 2026
+- Last verified: 19 December 2026
+- Source document: Bandhan Mutual Fund Factsheet, October 2026.
+
 
 
 ## 3. Bandhan Mid Cap Fund
