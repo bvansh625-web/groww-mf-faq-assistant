@@ -36,9 +36,23 @@ except Exception as error:
 
 schemes = sorted(set(row["scheme_name"] for row in faqs))
 
-st.write("Ask a question about these schemes:")
+st.write("### Available mutual fund schemes")
+
 for scheme in schemes:
     st.write(f"• {scheme}")
+
+st.write("### Try asking")
+
+sample_questions = [
+    "What is the risk of ELSS?",
+    "What is the benchmark of Flexi Cap?",
+    "What is the minimum SIP for Mid Cap?",
+    "What is the lock-in period of ELSS?",
+    "What is the exit load for Nifty 50?"
+]
+
+for sample in sample_questions:
+    st.write(f"💡 {sample}")
 
 question = st.text_input(
     "Your question",
