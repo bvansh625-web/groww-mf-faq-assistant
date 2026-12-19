@@ -126,13 +126,14 @@ if question:
             "Bandhan Nifty 50 Index Fund": ["nifty 50", "nifty index"]
         }
 
-        matched_scheme = next(
-            (
-                scheme for scheme in schemes
-                if scheme.lower() in q
-                or any(alias in q for alias in scheme_aliases.get(scheme, []))
-            ),
-            None
+        matched_scheme = None
+
+        for scheme in schemes:
+            aliases = scheme_aliases.get(scheme, [])
+            if scheme.lower() in q or any(alias in q for alias in aliases):
+                matched_scheme = scheme
+                break
+
         )
 
 )
