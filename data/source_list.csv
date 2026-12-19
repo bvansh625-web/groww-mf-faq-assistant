@@ -1,7 +1,10 @@
 
 source_name,category,url,verification_status
-Bandhan Mutual Fund,AMC,https://bandhanmutual.com/,Pending verification
-Bandhan Mutual Fund Downloads,Scheme Documents,https://bandhanmutual.com/downloads/kyc/,Pending verification
+Bandhan Mutual Fund,AMC,https://bandhanmutual.com/,Verified
+Bandhan Scheme Factsheets,Factsheet,https://cmsnew.bandhanmutual.com/category/factsheet/,Verified
+Bandhan Latest NAV,Current NAV,https://bandhanmutual.com/investor-service/latest-navs/,Verified
+Bandhan ELSS Tax Saver Fund,Scheme Page,https://bandhanmutual.com/mutual-funds/equity-funds/bandhan-elss-tax-saver-fund/regular,Verified
+Bandhan Mid Cap Fund,Scheme Page,https://bandhanmutual.com/mutual-funds/equity-funds/bandhan-mid-cap-fund/regular,Verified
 SEBI,Regulator,https://www.sebi.gov.in/,Pending verification
 AMFI,Industry Association,https://www.amfiindia.com/,Pending verification
 Groww Help Centre,Platform Help,https://groww.in/help,Pending verification
