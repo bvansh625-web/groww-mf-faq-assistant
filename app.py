@@ -45,17 +45,40 @@ question = st.text_input(
     placeholder="Example: What is the minimum SIP for Bandhan Mid Cap Fund?"
 )
 
+
 def find_topic(text):
     q = text.lower()
 
     topic_keywords = {
-        "Minimum SIP": ["sip", "systematic investment"],
-        "Minimum Investment": ["lump sum", "lumpsum", "minimum investment"],
-        "Riskometer": ["risk", "riskometer"],
-        "Benchmark": ["benchmark", "index"],
-        "Exit Load": ["exit load", "redemption charge"],
-        "Lock-in": ["lock-in", "lock in", "lockin"],
-        "Category": ["category", "fund type", "scheme type"]
+        "Minimum SIP": [
+            "sip", "systematic investment",
+            "start investing", "start with"
+        ],
+        "Minimum Investment": [
+            "lump sum", "lumpsum",
+            "minimum investment", "one time investment"
+        ],
+        "Riskometer": [
+            "risk", "riskometer", "risky",
+            "safe", "risk level"
+        ],
+        "Benchmark": [
+            "benchmark", "index", "tracks",
+            "tracking", "follows"
+        ],
+        "Exit Load": [
+            "exit load", "redemption charge",
+            "withdrawal charge", "withdraw money",
+            "withdrawal"
+        ],
+        "Lock-in": [
+            "lock-in", "lock in", "lockin",
+            "locked", "withdraw before"
+        ],
+        "Category": [
+            "category", "fund type",
+            "scheme type", "what type"
+        ]
     }
 
     for topic, keywords in topic_keywords.items():
@@ -63,6 +86,7 @@ def find_topic(text):
             return topic
 
     return None
+
 
 if question:
     q = question.lower()
