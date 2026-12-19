@@ -5,16 +5,20 @@ This document stores verified scheme information for the Groww Mutual Fund FAQ A
 
 ## 1. Bandhan Nifty 50 Index Fund
 
-- Official scheme page:
-- Scheme category:
-- Investment objective:
-- Benchmark:
-- Riskometer:
-- Minimum investment:
-- Minimum SIP:
-- Exit load:
-- Official factsheet:
-- Last verified date:
+- Official source: Bandhan Mutual Fund
+- Scheme category: Index Fund
+- Benchmark: Nifty 50 TRI (pending verification)
+- Minimum SIP: ₹100 (official AMC website)
+- Riskometer: Very High (official AMC website)
+- Minimum lump sum: Pending verification
+- Launch date: Pending verification
+- Exit load: Pending verification
+- Regular Plan BER: Pending verification
+- Direct Plan BER: Pending verification
+- Fund manager: Pending verification
+- Last verified: 19 December 2026
+- Research note: Do not use Bandhan Nifty 50 ETF figures as Index Fund figures.
+- Source: https://cmsnew.bandhanmutual.com/bandhan_fund_plan/bandhan-nifty-50-index-fund/
 
 
 ## 2. Bandhan Flexi Cap Fund
