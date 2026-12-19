@@ -51,19 +51,28 @@ This document stores verified scheme information for the Groww Mutual Fund FAQ A
 - Source document: Bandhan Mutual Fund Factsheet, October 2026.
 
 
-## 4. Bandhan ELSS Tax Saver Fund
 
-- Official scheme page:
-- Scheme category:
-- Investment objective:
-- Benchmark:
-- Riskometer:
-- Minimum investment:
-- Minimum SIP:
-- Exit load:
-- Lock-in period:
-- Official factsheet:
-- Last verified date:
+## 4. Bandhan ELSS - Tax Saver Fund
+
+- Official source: Bandhan Mutual Fund Factsheet
+- Factsheet date: October 2026
+- Page: 37
+- Scheme category: ELSS – Tax Saver Fund
+- Inception date: 26 December 2008
+- Investment objective: Long-term capital growth through a diversified equity portfolio.
+- Benchmark: BSE 500 TRI
+- Riskometer: Very High
+- Minimum lump sum: ₹500
+- Minimum SIP: ₹500
+- Lock-in period: 3 years
+- Exit load: Nil
+- Regular Plan BER: 1.56%
+- Direct Plan BER: 0.63%
+- Fund manager: Mr. Daylynn Pinto
+- NAV date: 30 October 2026
+- Last verified: 19 December 2026
+- Source document: Bandhan Mutual Fund Factsheet, October 2026.
+
 
 ## Research Rules
 
