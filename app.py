@@ -36,6 +36,17 @@ except Exception as error:
 
 schemes = sorted(set(row["scheme_name"] for row in faqs))
 
+verified_faqs = [
+    row for row in faqs
+    if row["verification_status"].strip().lower() == "verified"
+]
+
+col1, col2, col3 = st.columns(3)
+
+col1.metric("Total FAQs", len(faqs))
+col2.metric("Schemes Covered", len(schemes))
+col3.metric("Verified FAQs", len(verified_faqs))
+
 st.write("### Available mutual fund schemes")
 
 for scheme in schemes:
