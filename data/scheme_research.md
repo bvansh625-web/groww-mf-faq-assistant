@@ -19,6 +19,7 @@ This document stores verified scheme information for the Groww Mutual Fund FAQ A
 - Last verified: 19 December 2026
 - Research note: Do not use Bandhan Nifty 50 ETF figures as Index Fund figures.
 - Source: https://cmsnew.bandhanmutual.com/bandhan_fund_plan/bandhan-nifty-50-index-fund/
+  
 
 
 ## 2. Bandhan Flexi Cap Fund
