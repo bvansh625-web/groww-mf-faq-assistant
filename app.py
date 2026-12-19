@@ -1,29 +1,149 @@
 
+import csv
+from pathlib import Path
+
 import streamlit as st
 
 st.set_page_config(
     page_title="Groww Mutual Fund FAQ Assistant",
-    page_icon="📊",
+    page_icon="📘",
     layout="centered"
 )
 
-st.title("Groww Mutual Fund FAQ Assistant")
-
-st.write(
-    "Welcome! Ask questions about mutual funds "
-    "and get answers based on official public sources."
-)
+st.title("📘 Mutual Fund FAQ Assistant")
+st.caption("A Groww-inspired product case study | Bandhan Mutual Fund")
 
 st.info(
-    "This assistant provides factual information only. "
-    "It does not provide investment advice."
+    "Facts-only educational assistant. No personalised investment advice. "
+    "Never enter PAN, Aadhaar, folio numbers, OTPs or bank details."
 )
 
-question = st.text_input("Enter your mutual fund question")
+DATA_FILE = Path(__file__).parent / "data" / "faq_knowledge_base.csv"
 
-if st.button("Submit"):
-    if question.strip():
-        st.write("Your question:", question)
-        st.warning("The FAQ knowledge base will be connected in a later step.")
+@st.cache_data
+def load_faqs():
+    with open(DATA_FILE, "r", encoding="utf-8-sig", newline="") as file:
+        return list(csv.DictReader(file))
+
+try:
+    faqs = load_faqs()
+except FileNotFoundError:
+    st.error("FAQ knowledge base not found. Please check the data folder.")
+    st.stop()
+except Exception as error:
+    st.error(f"Could not load FAQ data: {error}")
+    st.stop()
+
+schemes = sorted(set(row["scheme_name"] for row in faqs))
+
+st.write("Ask a question about these schemes:")
+for scheme in schemes:
+    st.write(f"• {scheme}")
+
+question = st.text_input(
+    "Your question",
+    placeholder="Example: What is the minimum SIP for Bandhan Mid Cap Fund?"
+)
+
+def find_topic(text):
+    q = text.lower()
+
+    topic_keywords = {
+        "Minimum SIP": ["sip", "systematic investment"],
+        "Minimum Investment": ["lump sum", "lumpsum", "minimum investment"],
+        "Riskometer": ["risk", "riskometer"],
+        "Benchmark": ["benchmark", "index"],
+        "Exit Load": ["exit load", "redemption charge"],
+        "Lock-in": ["lock-in", "lock in", "lockin"],
+        "Category": ["category", "fund type", "scheme type"]
+    }
+
+    for topic, keywords in topic_keywords.items():
+        if any(keyword in q for keyword in keywords):
+            return topic
+
+    return None
+
+if question:
+    q = question.lower()
+
+    blocked_terms = [
+        "pan number", "aadhaar", "otp",
+        "account number", "folio number",
+        "bank account", "password"
+    ]
+
+    advice_terms = [
+        "should i buy", "should i sell",
+        "should i invest", "which fund is best",
+        "recommend a fund", "where should i invest"
+    ]
+
+    if any(term in q for term in blocked_terms):
+        st.warning(
+            "Please do not enter personal or financial account information."
+        )
+
+    elif any(term in q for term in advice_terms):
+        st.warning(
+            "I can explain scheme facts, but I cannot recommend "
+            "buying, holding or selling mutual funds."
+        )
+        st.markdown(
+            "[SEBI Investor Education](https://investor.sebi.gov.in/)"
+        )
+
     else:
-        st.warning("Please enter a question.")
+        matched_scheme = next(
+            (scheme for scheme in schemes if scheme.lower() in q),
+            None
+        )
+
+        topic = find_topic(q)
+
+        if not matched_scheme:
+            st.warning(
+                "Please include the full Bandhan scheme name in your question."
+            )
+
+        elif not topic:
+            st.warning(
+                "Please ask about the category, benchmark, minimum SIP, "
+                "minimum investment, risk level, exit load or lock-in."
+            )
+
+        else:
+            result = next(
+                (
+                    row for row in faqs
+                    if row["scheme_name"] == matched_scheme
+                    and row["topic"].lower() == topic.lower()
+                ),
+                None
+            )
+
+            if result:
+                st.subheader("Answer")
+                st.write(result["answer"])
+
+                st.markdown(
+                    f"**Source:** [{result['source_url']}]"
+                    f"({result['source_url']})"
+                )
+
+                st.caption(
+                    f"Source date: {result['source_date']} | "
+                    f"Verification: {result['verification_status']}"
+                )
+            else:
+                st.warning(
+                    "I don't have a verified answer for this question yet."
+                )
+
+st.divider()
+
+st.caption(
+    "Prototype only. This assistant does not connect to Groww accounts, "
+    "access portfolios or execute transactions. Always verify current "
+    "scheme information with the official AMC."
+)
