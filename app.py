@@ -118,20 +118,23 @@ if question:
         )
 
     else:
-       scheme_aliases = {
-    "Bandhan ELSS Tax Saver Fund": ["elss", "tax saver"],
-    "Bandhan Flexi Cap Fund": ["flexi cap", "flexicap"],
-    "Bandhan Mid Cap Fund": ["mid cap", "midcap"],
-    "Bandhan Nifty 50 Index Fund": ["nifty 50", "nifty index"]
-}
+       
+        scheme_aliases = {
+            "Bandhan ELSS Tax Saver Fund": ["elss", "tax saver"],
+            "Bandhan Flexi Cap Fund": ["flexi cap", "flexicap"],
+            "Bandhan Mid Cap Fund": ["mid cap", "midcap"],
+            "Bandhan Nifty 50 Index Fund": ["nifty 50", "nifty index"]
+        }
 
-matched_scheme = next(
-    (
-        scheme for scheme in schemes
-        if scheme.lower() in q
-        or any(alias in q for alias in scheme_aliases.get(scheme, []))
-    ),
-    None
+        matched_scheme = next(
+            (
+                scheme for scheme in schemes
+                if scheme.lower() in q
+                or any(alias in q for alias in scheme_aliases.get(scheme, []))
+            ),
+            None
+        )
+
 )
         )
 
