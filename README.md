@@ -113,3 +113,38 @@ This project aims to make this information easier to find through a single, user
 ## 4. Product Objective
 
 To provide a simple, accessible and source-backed FAQ experience while maintaining financial safety and avoiding personalised investment recommendations.
+
+
+## 5. Key Features
+
+- Search-based mutual fund FAQ assistant
+- Four Bandhan Mutual Fund schemes
+- Scheme selection dropdown
+- Keyword-based question matching
+- FAQ coverage dashboard
+- Official source links for answers
+- Source dates and verification status
+- User feedback interaction
+- Financial safety warnings
+- Investment-advice restriction
+
+## 6. Product Decisions
+
+| Product Decision | Reason |
+|---|---|
+| Source-backed answers | Improve transparency and trust |
+| Scheme selection dropdown | Simplify user experience |
+| Keyword-based matching | Support common question variations |
+| Safety restrictions | Avoid personalised investment advice |
+| Feedback interaction | Demonstrate a user feedback loop |
+| FAQ coverage dashboard | Track available information |
+
+## 7. Success Metrics
+
+The following metrics could be tracked in a production version:
+
+- FAQ answer success rate
+- Search-to-answer completion rate
+- Helpful feedback percentage
+- Unanswered question rate
+- Source verification coverage
