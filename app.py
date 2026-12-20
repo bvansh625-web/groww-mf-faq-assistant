@@ -159,11 +159,15 @@ if question:
 
         matched_scheme = None
 
-        for scheme in schemes:
-            aliases = scheme_aliases.get(scheme, [])
-            if scheme.lower() in q or any(alias in q for alias in aliases):
-                matched_scheme = scheme
-                break
+        if selected_scheme != "All schemes":
+            matched_scheme = selected_scheme
+
+        else:
+            for scheme in schemes:
+                aliases = scheme_aliases.get(scheme, [])
+                if scheme.lower() in q or any(alias in q for alias in aliases):
+                    matched_scheme = scheme
+                    break
 
         topic = find_topic(q)
 
