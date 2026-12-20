@@ -65,9 +65,15 @@ sample_questions = [
 for sample in sample_questions:
     st.write(f"💡 {sample}")
 
+selected_scheme = st.selectbox(
+    "Select a mutual fund scheme",
+    ["All schemes"] + schemes
+)
+
 question = st.text_input(
     "Your question",
-    placeholder="Example: What is the minimum SIP for Bandhan Mid Cap Fund?"
+    placeholder="Example: What is the minimum SIP?"
+
 )
 
 
