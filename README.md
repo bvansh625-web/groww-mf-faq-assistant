@@ -148,3 +148,45 @@ The following metrics could be tracked in a production version:
 - Helpful feedback percentage
 - Unanswered question rate
 - Source verification coverage
+
+
+## 8. Technology Stack
+
+- Python
+- Streamlit
+- CSV-based FAQ knowledge base
+- GitHub
+- Streamlit Community Cloud
+
+## 9. Project Structure
+
+```text
+groww-mf-faq-assistant/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── disclaimer.txt
+│
+└── data/
+    ├── source_list.csv
+    ├── scheme_research.md
+    └── faq_knowledge_base.csv
+```
+
+## 10. Current Limitations
+
+- Uses predefined FAQ data rather than a live AI model.
+- Answers are limited to available knowledge-base entries.
+- Does not connect to Groww accounts.
+- Does not access investor portfolios.
+- Does not execute financial transactions.
+- FAQ accuracy depends on source verification and updates.
+
+## 11. Future Improvements
+
+- Semantic search for natural-language questions.
+- Automated FAQ updates from official AMC sources.
+- Persistent user feedback analytics.
+- More mutual fund schemes and AMCs.
+- Improved unanswered-question tracking.
