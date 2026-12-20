@@ -218,6 +218,25 @@ if search_button and question:
                         f"Verification status: {result['verification_status']}"
                     )
 
+
+                with st.container(border=True):
+                    st.subheader("Your Answer")
+                    st.write(result["answer"])
+
+                    st.divider()
+
+                    st.markdown(
+                        f"**Source:** [View official source]({result['source_url']})"
+                    )
+
+                    st.caption(
+                        f"Source date: {result['source_date']}"
+                    )
+
+                    st.caption(
+                        f"Verification status: {result['verification_status']}"
+                    )
+
 st.divider()
 
 st.caption(
