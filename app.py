@@ -198,23 +198,27 @@ if search_button and question:
                 None
             )
 
+           
             if result:
-                st.subheader("Answer")
-                st.write(result["answer"])
+                st.success("Answer found")
 
-                st.markdown(
-                    f"**Source:** [{result['source_url']}]"
-                    f"({result['source_url']})"
-                )
+                with st.container(border=True):
+                    st.subheader("Your Answer")
+                    st.write(result["answer"])
 
-                st.caption(
-                    f"Source date: {result['source_date']} | "
-                    f"Verification: {result['verification_status']}"
-                )
-            else:
-                st.warning(
-                    "I don't have a verified answer for this question yet."
-                )
+                    st.divider()
+
+                    st.markdown(
+                        f"**Source:** [View official source]({result['source_url']})"
+                    )
+
+                    st.caption(
+                        f"Source date: {result['source_date']}"
+                    )
+
+                    st.caption(
+                        f"Verification status: {result['verification_status']}"
+                    )
 
 st.divider()
 
