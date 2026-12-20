@@ -258,3 +258,15 @@ st.caption(
     "access portfolios or execute transactions. Always verify current "
     "scheme information with the official AMC."
 )
+st.divider()
+
+st.caption(
+    "Product Case Study | Mutual Fund FAQ Assistant"
+)
+
+st.caption(
+    "Designed to demonstrate product thinking, "
+    "user experience, information retrieval and financial safety."
+)
+
+st.caption("Version 1.0")
