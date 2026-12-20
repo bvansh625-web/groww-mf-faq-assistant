@@ -70,9 +70,16 @@ selected_scheme = st.selectbox(
     ["All schemes"] + schemes
 )
 
-question = st.text_input(
-    "Your question",
-    placeholder="Example: What is the minimum SIP?"
+with st.form("faq_search_form"):
+    question = st.text_input(
+        "Your question",
+        placeholder="Example: What is the minimum SIP?"
+    )
+
+    search_button = st.form_submit_button("Search Answer")
+
+if search_button and question:
+    st.write("Searching for your answer...")
 
 )
 
@@ -119,7 +126,7 @@ def find_topic(text):
     return None
 
 
-if question:
+if search_button and question:
     q = question.lower()
 
     blocked_terms = [
