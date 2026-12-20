@@ -190,3 +190,32 @@ groww-mf-faq-assistant/
 - Persistent user feedback analytics.
 - More mutual fund schemes and AMCs.
 - Improved unanswered-question tracking.
+
+
+## 12. Sample Questions
+
+The assistant supports questions such as:
+
+1. What is the minimum SIP for Bandhan Mid Cap Fund?
+2. What is the benchmark of Bandhan Flexi Cap Fund?
+3. What is the lock-in period for Bandhan ELSS Tax Saver Fund?
+4. What is the risk level of Bandhan Nifty 50 Index Fund?
+5. What is the exit load for Bandhan Mid Cap Fund?
+
+Each supported answer is retrieved from the curated FAQ knowledge base and displayed with its source link.
+
+## 13. Data Sources
+
+The project uses publicly available information from:
+
+- Bandhan Mutual Fund official scheme pages.
+- Bandhan Mutual Fund factsheets and scheme documents.
+- SEBI investor education resources.
+
+The detailed source references are maintained in `data/source_list.csv`.
+
+## 14. Disclaimer
+
+This is an educational product prototype, not an official Groww product or financial advisory service.
+
+It does not provide personalised investment recommendations. Always verify current scheme information using official AMC documents before making financial decisions.
