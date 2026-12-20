@@ -84,3 +84,32 @@ groww-mf-faq-assistant/
 - Deploy the application using Streamlit Community Cloud
 - Measure answer accuracy and user satisfaction
 
+
+## 1. Project Overview
+
+The Mutual Fund FAQ Assistant is a Groww-inspired product case study built using Streamlit and Python.
+
+It helps users find factual information about selected Bandhan Mutual Fund schemes through a simple question-and-answer interface.
+
+## 2. Problem Statement
+
+Mutual fund investors often need to search multiple pages to find basic scheme information, such as:
+
+- Minimum SIP amount
+- Fund category
+- Benchmark
+- Risk level
+- Exit load
+- Lock-in period
+
+This project aims to make this information easier to find through a single, user-friendly interface.
+
+## 3. Target Users
+
+- First-time mutual fund investors
+- Existing mutual fund investors
+- Users researching mutual fund schemes
+
+## 4. Product Objective
+
+To provide a simple, accessible and source-backed FAQ experience while maintaining financial safety and avoiding personalised investment recommendations.
