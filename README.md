@@ -219,3 +219,16 @@ The detailed source references are maintained in `data/source_list.csv`.
 This is an educational product prototype, not an official Groww product or financial advisory service.
 
 It does not provide personalised investment recommendations. Always verify current scheme information using official AMC documents before making financial decisions.
+
+## How to Run Locally
+
+1. Clone this repository.
+2. Install the required dependencies:
+
+   `pip install -r requirements.txt`
+
+3. Start the Streamlit application:
+
+   `streamlit run app.py`
+
+The application will open in your browser.
