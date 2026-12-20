@@ -1,6 +1,10 @@
 
 [# Groww Mutual Fund FAQ Assistant](https://groww-mf-faq-assistant-bcpgzy3ooxyslez4clkge5.streamlit.app)
 
+## Application Preview
+
+![Mutual Fund FAQ Assistant Homepage](docs/homepage.png)
+
 ## 1. Project Overview
 
 The Groww Mutual Fund FAQ Assistant is an AI-powered assistant designed to answer common mutual fund questions using verified official public information.
