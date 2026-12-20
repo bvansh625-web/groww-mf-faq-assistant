@@ -237,7 +237,21 @@ if search_button and question:
                         f"Verification status: {result['verification_status']}"
                     )
 
+
 st.divider()
+st.subheader("Was this answer helpful?")
+
+feedback = st.radio(
+    "Share your feedback",
+    ["Select an option", "Yes", "No"],
+    horizontal=True
+)
+
+if feedback == "Yes":
+    st.success("Thank you for your feedback!")
+
+elif feedback == "No":
+    st.info("Thank you. We'll work on improving the answer experience.")
 
 st.caption(
     "Prototype only. This assistant does not connect to Groww accounts, "
