@@ -83,7 +83,6 @@ if search_button and question:
 
 )
 
-
 def find_topic(text):
     q = text.lower()
 
