@@ -80,7 +80,6 @@ with st.form("faq_search_form"):
 
 if search_button and question:
     st.write("Searching for your answer...")
-)
 
 def find_topic(text):
     q = text.lower()
