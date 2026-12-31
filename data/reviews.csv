@@ -1,1 +1,7 @@
 review_id,review_date,rating,review_text,source,review_url
+review_id,review_date,rating,review_text,source,review_url
+GR001,2026-10-13,,The app makes investing simple, but redeeming your money is a huge problem. I requested a withdrawal 3 weeks ago, and while the app status says Transaction Successful, the funds were never credited to my bank account.,Google Play,https://play.google.com/store/apps/details?id=com.nextbillion.groww
+GR002,2026-10-23,,The application frequently freezes or stops working during live market hours, especially when I need to exit a position urgently.,Google Play,https://play.google.com/store/apps/details?id=com.nextbillion.groww
+GR003,2026-12-08,,There is no option to invest in US stocks using an SBI bank account. Customers should be informed clearly about unsupported banks.,Google Play,https://play.google.com/store/apps/details?id=com.nextbillion.groww
+GR004,2026-12-28,,The app lags and hangs during volatile market hours. Charts freeze when traders need them most.,Google Play,https://play.google.com/store/apps/details?id=com.nextbillion.groww
+GR005,2026-12-29,,Depositing money is instant, but withdrawing takes longer. F&O and exchange charges are also high.,Google Play,https://play.google.com/store/apps/details?id=com.nextbillion.groww
