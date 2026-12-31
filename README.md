@@ -256,3 +256,13 @@ One public review excerpt mentioned high F&O and exchange charges. This is a low
 
 ### Animation
 The Review Intelligence page includes a subtle pulsing “Review Intelligence Active” status indicator.
+
+## Milestone 2.0 – Workflow Evidence
+
+### Gmail Draft
+![Gmail Draft](docs/gmail_draft.png)
+
+### Notion Product Update
+[View Approved Product Update](https://app.notion.com/4478bdd71ddd81bd86edefd6ec8d22b3)
+
+Note: The email was created as a draft and was not sent.
