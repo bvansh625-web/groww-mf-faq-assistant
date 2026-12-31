@@ -13,8 +13,8 @@ Futures and Options (F&O) trades may involve multiple charges. The applicable am
 
 ## Official Sources
 
-1. Groww Pricing and Charges: https://groww.in/pricing
-2. Groww F&O Charges: https://groww.in/blog/futures-and-options-trading-charges
+1. [Groww F&O Pricing and Charges](https://groww.in/pricing/futures-and-options)
+2. [Groww — How much is the brokerage?](https://groww.in/help/stocks%2C-f%26o-%26ipo/searchable/how-much-is-the-brokerage)
 
 **Last checked:** 31 December 2026
 
