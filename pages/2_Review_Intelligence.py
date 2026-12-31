@@ -8,7 +8,25 @@ st.set_page_config(page_title="Groww Review Intelligence", layout="wide")
 
 st.title("Groww – Review Intelligence Workflow")
 st.caption("Version 2.0 | Preliminary product feedback analysis")
-
+st.markdown("""
+<style>
+@keyframes pulse {
+    0% { opacity: 0.5; transform: scale(0.98); }
+    50% { opacity: 1; transform: scale(1.02); }
+    100% { opacity: 0.5; transform: scale(0.98); }
+}
+.analysis-status {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: #e8f5e9;
+    color: #187a35;
+    font-weight: 600;
+    animation: pulse 2s infinite;
+}
+</style>
+<div class="analysis-status">● Review Intelligence Active</div>
+""", unsafe_allow_html=True)
 # Load review dataset
 file_path = Path("data/reviews.csv")
 
