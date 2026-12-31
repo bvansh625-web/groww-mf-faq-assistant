@@ -236,3 +236,23 @@ It does not provide personalised investment recommendations. Always verify curre
    `streamlit run app.py`
 
 The application will open in your browser.
+
+## Version 2.0 — Review Intelligence Workflow
+
+The Version 2.0 prototype analyses a small CSV sample of public Groww app-review excerpts and groups relevant Mutual Fund and F&O feedback into preliminary themes. It highlights potential fee concerns, prepares a weekly product pulse (maximum 250 words), and provides a factual F&O fee explainer with official source links.
+
+### How to run
+1. Open the Streamlit demo.
+2. Select **Review Intelligence** from the sidebar.
+3. Review the CSV, detected themes, fee signal, and generated product pulse.
+4. Review the fee explainer and official sources.
+5. Select the human approval checkbox to enable downloads of the product update and email draft text.
+
+### Human approval and external actions
+The Streamlit checkbox gates downloadable output files only. It does not itself write to Notion or Gmail. For this project demonstration, after explicit approval in ChatGPT, the connected Notion integration appended the structured update to the project page and the connected Gmail integration created an email draft. The email was not sent. Direct Notion and Gmail integration from the Streamlit app is not implemented.
+
+### Fee issue identified
+One public review excerpt mentioned high F&O and exchange charges. This is a low-confidence signal from one direct complaint, not proof of recurring fee confusion. The sample contains two F&O-tagged reviews and no confirmed Mutual Fund review. It is a small sample, not a complete export or internal customer data. Review excerpts are shortened summaries, not verbatim quotes. Ratings were not verified and remain blank.
+
+### Animation
+The Review Intelligence page includes a subtle pulsing “Review Intelligence Active” status indicator.
